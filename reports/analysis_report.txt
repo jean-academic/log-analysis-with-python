@@ -1,0 +1,7 @@
+Relatório de Análise de logs
+=======================================
+IPs com falhas repetidas de login:
+
+189.23.45.10 - 3 tentativas
+91.200.14.3 - 3 tentativas
+177.54.22.9 - 2 tentativas
